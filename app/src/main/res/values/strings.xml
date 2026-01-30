@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Kiểm Kê</string>
+
+    <!-- Main Tabs -->
+    <string name="tab_scan">Quét</string>
+    <string name="tab_history">Lịch sử</string>
+
+    <!-- Scan Screen States -->
+    <string name="status_waiting_for_first">Chờ quét mã 1</string>
+    <string name="status_waiting_for_second">Chờ quét mã 2</string>
+    <string name="status_match">TRÙNG KHỚP</string>
+    <string name="status_mismatch">KHÔNG TRÙNG</string>
+
+    <!-- Scan Screen Labels -->
+    <string name="label_first_code">Mã quét 1:</string>
+    <string name="label_second_code">Mã quét 2:</string>
+    <string name="label_placeholder">---</string>
+    <string name="label_result">Kết quả:</string>
+
+    <!-- Internet Status -->
+    <string name="internet_connected">Internet: Đã kết nối</string>
+    <string name="internet_disconnected">Internet: Mất kết nối</string>
+
+    <!-- Sync Status -->
+    <string name="sync_status_pending">Chưa gửi</string>
+    <string name="sync_status_synced">Đã gửi</string>
+
+</resources>
